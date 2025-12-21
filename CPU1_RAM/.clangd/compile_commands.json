@@ -1,0 +1,47 @@
+[
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/empty_sysconfig_main.c"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/source/pm_tformat_source.c"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/source/pm_tformat_crc.c"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/source/tformat.c"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg/board.c"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg/c2000ware_libraries.c"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg/clb_config.c"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc++",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg/clb_sim.cpp"
+   },
+   {
+      "directory" : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM",
+      "command"   : "clang++ -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/app/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/lib/include\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt\" -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/device\" -I\"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/\" -I\"C:/ti/ccs2020/ccs/tools/compiler/ti-cgt-c2000_22.6.2.LTS/include\" -DDEBUG -DCPU1 -D_F2837X -I\"C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg\" -DF2837xD=1 -I\"C:/ti/C2000Ware_6_00_01_00/device_support/f2837xd/common/include/\" -xc",
+      "file"      : "C:/Users/ZZYY/workspace_ccstheia/empty_sysconfig_337zwt/CPU1_RAM/syscfg/device.c"
+   }
+]

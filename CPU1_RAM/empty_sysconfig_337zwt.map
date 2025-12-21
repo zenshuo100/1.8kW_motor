@@ -1,0 +1,586 @@
+******************************************************************************
+             TMS320C2000 Linker PC v22.6.2                     
+******************************************************************************
+>> Linked Sun Dec 21 23:48:04 2025
+
+OUTPUT FILE NAME:   <empty_sysconfig_337zwt.out>
+ENTRY POINT SYMBOL: "code_start"  address: 00000000
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+PAGE 0:
+  BEGIN                 00000000   00000002  00000002  00000000  RWIX
+  RAMM0                 00000123   000002dd  000002d9  00000004  RWIX
+  RAMLS0                00008000   00000800  00000800  00000000  RWIX
+  RAMLS1                00008800   00000800  0000061e  000001e2  RWIX
+  RAMLS2                00009000   00000800  00000000  00000800  RWIX
+  RAMLS3                00009800   00000800  00000000  00000800  RWIX
+  RAMLS4                0000a000   00000800  00000000  00000800  RWIX
+  RAMD0                 0000b000   00000800  00000800  00000000  RWIX
+  RAMGS0                0000c000   00001000  00000e22  000001de  RWIX
+  FLASHA                00080002   00001ffe  00000000  00001ffe  RWIX
+  FLASHB                00082000   00002000  00000000  00002000  RWIX
+  FLASHC                00084000   00002000  00000000  00002000  RWIX
+  FLASHD                00086000   00002000  00000000  00002000  RWIX
+  FLASHE                00088000   00008000  00000000  00008000  RWIX
+  FLASHF                00090000   00008000  00000000  00008000  RWIX
+  FLASHG                00098000   00008000  00000000  00008000  RWIX
+  FLASHH                000a0000   00008000  00000000  00008000  RWIX
+  FLASHI                000a8000   00008000  00000000  00008000  RWIX
+  FLASHJ                000b0000   00008000  00000000  00008000  RWIX
+  FLASHK                000b8000   00002000  00000000  00002000  RWIX
+  FLASHL                000ba000   00002000  00000000  00002000  RWIX
+  FLASHM                000bc000   00002000  00000000  00002000  RWIX
+  FLASHN                000be000   00001ff0  00000000  00001ff0  RWIX
+  RESET                 003fffc0   00000002  00000000  00000002  RWIX
+
+PAGE 1:
+  BOOT_RSVD             00000002   00000121  00000000  00000121  RWIX
+  RAMM1                 00000400   000003f8  000003f8  00000000  RWIX
+  RAMLS5                0000a800   00000800  000007f9  00000007  RWIX
+  RAMD1                 0000b800   00000800  00000000  00000800  RWIX
+  RAMGS1                0000d000   00001000  00000050  00000fb0  RWIX
+  RAMGS2                0000e000   00001000  00000000  00001000  RWIX
+  RAMGS3                0000f000   00001000  00000000  00001000  RWIX
+  RAMGS4                00010000   00001000  00000000  00001000  RWIX
+  RAMGS5                00011000   00001000  00000000  00001000  RWIX
+  RAMGS6                00012000   00001000  00000000  00001000  RWIX
+  RAMGS7                00013000   00001000  00000000  00001000  RWIX
+  RAMGS8                00014000   00001000  00000000  00001000  RWIX
+  RAMGS9                00015000   00001000  00000000  00001000  RWIX
+  RAMGS10               00016000   00001000  00000000  00001000  RWIX
+  RAMGS11               00017000   00001000  00000000  00001000  RWIX
+  RAMGS12               00018000   00001000  00000000  00001000  RWIX
+  RAMGS13               00019000   00001000  00000000  00001000  RWIX
+  RAMGS14               0001a000   00001000  00000000  00001000  RWIX
+  RAMGS15               0001b000   00000ff8  00000000  00000ff8  RWIX
+  CPU2TOCPU1RAM         0003f800   00000400  00000000  00000400  RWIX
+  CPU1TOCPU2RAM         0003fc00   00000400  00000000  00000400  RWIX
+  CANA_MSG_RAM          00049000   00000800  00000000  00000800  RWIX
+  CANB_MSG_RAM          0004b000   00000800  00000000  00000800  RWIX
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+codestart 
+*          0    00000000    00000002     
+                  00000000    00000002     f2837xd_codestartbranch.obj (codestart)
+
+.cinit     0    000003c2    0000003a     
+                  000003c2    00000009     (.cinit..data.3.load) [load image, compression = lzss]
+                  000003cb    00000008     (.cinit..data.1.load) [load image, compression = lzss]
+                  000003d3    00000001     --HOLE-- [fill = 0]
+                  000003d4    00000006     (.cinit..data.2.load) [load image]
+                  000003da    00000006     (__TI_handler_table)
+                  000003e0    00000004     (.cinit..bss.1.load) [load image, compression = zero_init]
+                  000003e4    00000004     (.cinit..bss.2.load) [load image, compression = zero_init]
+                  000003e8    00000014     (__TI_cinit_table)
+
+.reset     0    003fffc0    00000000     DSECT
+
+.stack     1    00000400    000003f8     UNINITIALIZED
+                  00000400    000003f8     --HOLE--
+
+.init_array 
+*          0    00000123    00000000     UNINITIALIZED
+
+GETBUFFER 
+*          0    0003f800    00000000     DSECT
+
+GETWRITEIDX 
+*          0    0003f800    00000000     DSECT
+
+PUTREADIDX 
+*          0    0003f800    00000000     DSECT
+
+.TI.ramfunc.1 
+*          0    00000123    0000029f     
+                  00000123    0000029b     pm_tformat_source.obj (.TI.ramfunc)
+                  000003be    00000004     driverlib_eabi.lib : sysctl.obj (.TI.ramfunc)
+
+.text.1    0    00008000    00000800     
+                  00008000    00000255     pm_tformat_source.obj (.text)
+                  00008255    0000023f     tformat.obj (.text)
+                  00008494    00000209     driverlib_eabi.lib : sysctl.obj (.text:SysCtl_setClock)
+                  0000869d    00000068                        : sysctl.obj (.text:SysCtl_getDeviceParametric)
+                  00008705    0000005c                        : spi.obj (.text:SPI_setConfig)
+                  00008761    00000059                        : clb.obj (.text:CLB_configCounterLoadMatch)
+                  000087ba    0000003d                        : interrupt.obj (.text:Interrupt_initModule)
+                  000087f7    00000009                        : sysctl.obj (.text:SysCtl_serviceWatchdog)
+
+.text.2    0    00008800    0000061e     
+                  00008800    00000052     driverlib_eabi.lib : gpio.obj (.text:GPIO_setPadConfig)
+                  00008852    00000051                        : sysctl.obj (.text:SysCtl_getClock)
+                  000088a3    00000048                        : sysctl.obj (.text:SysCtl_selectOscSource)
+                  000088eb    0000003d                        : sysctl.obj (.text:SysCtl_selectOscSourceAuxPLL)
+                  00008928    00000039     empty_sysconfig_main.obj (.text)
+                  00008961    00000037     driverlib_eabi.lib : gpio.obj (.text:GPIO_setControllerCore)
+                  00008998    00000037                        : gpio.obj (.text:GPIO_setPinConfig)
+                  000089cf    00000037                        : gpio.obj (.text:GPIO_setQualificationMode)
+                  00008a06    00000037                        : interrupt.obj (.text:Interrupt_enable)
+                  00008a3d    00000036                        : spi.obj (.text:SPI_clearInterruptStatus)
+                  00008a73    00000033     pm_tformat_crc.obj (.text)
+                  00008aa6    00000031     driverlib_eabi.lib : gpio.obj (.text:GPIO_setDirectionMode)
+                  00008ad7    0000002f                        : spi.obj (.text:SPI_enableInterrupt)
+                  00008b06    0000002f                        : xbar.obj (.text:XBAR_setCLBMuxConfig)
+                  00008b35    0000002e                        : clb.obj (.text:CLB_writeInterface)
+                  00008b63    0000002e                        : xbar.obj (.text:XBAR_setOutputMuxConfig)
+                  00008b91    0000002e     rts2800_fpu32_eabi.lib : copy_decompress_lzss.c.obj (.text:decompress:lzss)
+                  00008bbf    0000002b                            : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit)
+                  00008bea    00000029                            : exit.c.obj (.text)
+                  00008c13    00000028     driverlib_eabi.lib : sysctl.obj (.text:CPUTimer_selectClockSource)
+                  00008c3b    0000001f                        : sysctl.obj (.text:CPUTimer_getTimerOverflowStatus)
+                  00008c5a    0000001e                        : interrupt.obj (.text:Interrupt_initVectorTable)
+                  00008c78    0000001d     rts2800_fpu32_eabi.lib : memcpy.c.obj (.text)
+                  00008c95    0000001b     driverlib_eabi.lib : clb.obj (.text:CLB_isBaseValid)
+                  00008cb0    0000001a                        : sysctl.obj (.text:CPUTimer_startTimer)
+                  00008cca    0000001a                        : sysctl.obj (.text:SysCtl_getLowSpeedClock)
+                  00008ce4    00000017                        : sysctl.obj (.text:CPUTimer_isBaseValid)
+                  00008cfb    00000017                        : spi.obj (.text:SPI_isBaseValid)
+                  00008d12    00000017     rts2800_fpu32_eabi.lib : boot28.asm.obj (.text)
+                  00008d29    00000016     driverlib_eabi.lib : interrupt.obj (.text:Interrupt_defaultHandler)
+                  00008d3f    00000014                        : sysctl.obj (.text:CPUTimer_stopTimer)
+                  00008d53    00000012                        : sysctl.obj (.text:CPUTimer_clearOverflowFlag)
+                  00008d65    00000012                        : sysctl.obj (.text:CPUTimer_disableInterrupt)
+                  00008d77    00000011                        : sysctl.obj (.text:CPUTimer_setPeriod)
+                  00008d88    0000000f                        : sysctl.obj (.text:SysCtl_pollCpuTimer)
+                  00008d97    0000000e                        : clb.obj (.text:CLB_isAddressValid)
+                  00008da5    0000000e                        : gpio.obj (.text:GPIO_isPinValid)
+                  00008db3    0000000d                        : interrupt.obj (.text:Interrupt_disableGlobal)
+                  00008dc0    0000000d                        : interrupt.obj (.text:Interrupt_enableGlobal)
+                  00008dcd    0000000d     rts2800_fpu32_eabi.lib : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset)
+                  00008dda    0000000c                            : args_main.c.obj (.text)
+                  00008de6    0000000b     driverlib_eabi.lib : sysctl.obj (.text:SysCtl_isMCDClockFailureDetected)
+                  00008df1    0000000a                        : interrupt.obj (.text:Interrupt_nmiHandler)
+                  00008dfb    00000009     rts2800_fpu32_eabi.lib : _lock.c.obj (.text)
+                  00008e04    00000008                            : copy_decompress_none.c.obj (.text:decompress:none)
+                  00008e0c    00000008     f2837xd_codestartbranch.obj (.text)
+                  00008e14    00000007     driverlib_eabi.lib : sysctl.obj (.text:SysCtl_resetMCD)
+                  00008e1b    00000002     rts2800_fpu32_eabi.lib : pre_init.c.obj (.text)
+                  00008e1d    00000001                            : startup.c.obj (.text)
+
+.text.3    0    0000b000    00000800     
+                  0000b000    00000473     device.obj (.text)
+                  0000b473    0000026b     clb_config.obj (.text)
+                  0000b6de    00000090     driverlib_eabi.lib : sysctl.obj (.text:SysCtl_selectXTAL)
+                  0000b76e    00000088     rts2800_fpu32_eabi.lib : fs_div28.asm.obj (.text)
+                  0000b7f6    0000000a     driverlib_eabi.lib : interrupt.obj (.text:Interrupt_illegalOperationHandler)
+
+.TI.ramfunc.2 
+*          0    0000c000    0000043b     
+                  0000c000    00000334     tformat.obj (.TI.ramfunc)
+                  0000c334    000000c1     pm_tformat_crc.obj (.TI.ramfunc)
+                  0000c3f5    00000046     tformat.obj (.TI.ramfunc:retain)
+
+.text.4    0    0000c43b    000009e7     
+                  0000c43b    000009e7     board.obj (.text)
+
+.const.1   1    0000a800    00000238     
+                  0000a800    00000175     board.obj (.const:.string)
+                  0000a975    00000001     --HOLE-- [fill = 0]
+                  0000a976    000000c2     driverlib_eabi.lib : sysctl.obj (.const:.string)
+
+.data.1    1    0000aa38    00000008     UNINITIALIZED
+                  0000aa38    00000006     rts2800_fpu32_eabi.lib : exit.c.obj (.data)
+                  0000aa3e    00000002                            : _lock.c.obj (.data:_lock)
+
+.const.2   1    0000aa40    000004b7     
+                  0000aa40    000000c1     tformat.obj (.const)
+                  0000ab01    00000001     --HOLE-- [fill = 0]
+                  0000ab02    000000bc     driverlib_eabi.lib : gpio.obj (.const:.string)
+                  0000abbe    000000bb                        : clb.obj (.const:.string)
+                  0000ac79    00000001     --HOLE-- [fill = 0]
+                  0000ac7a    000000bb                        : spi.obj (.const:.string)
+                  0000ad35    00000001     --HOLE-- [fill = 0]
+                  0000ad36    000000b9     tformat.obj (.const:.string)
+                  0000adef    00000001     --HOLE-- [fill = 0]
+                  0000adf0    0000007b     pm_tformat_source.obj (.const:.string)
+                  0000ae6b    00000001     --HOLE-- [fill = 0]
+                  0000ae6c    0000004e     device.obj (.const:.string)
+                  0000aeba    0000003d     clb_config.obj (.const:.string)
+
+.bss.1     1    0000aef8    00000100     UNINITIALIZED
+                  0000aef8    00000100     empty_sysconfig_main.obj (.bss:tformatCRCtable)
+
+.data.2    1    0000aff8    00000002     UNINITIALIZED
+                  0000aff8    00000002     rts2800_fpu32_eabi.lib : _lock.c.obj (.data:_unlock)
+
+.bss.2     1    0000d000    00000030     UNINITIALIZED
+                  0000d000    00000013     empty_sysconfig_main.obj (.bss)
+                  0000d013    00000001     --HOLE--
+                  0000d014    00000010     empty_sysconfig_main.obj (.bss:retain)
+                  0000d024    0000000c     empty_sysconfig_main.obj (.bss:tformatRxData)
+
+.data.3    1    0000d030    00000020     UNINITIALIZED
+                  0000d030    00000020     clb_config.obj (.data:TileTformatHLCInstr)
+
+MODULE SUMMARY
+
+       Module                        code   ro data   rw data
+       ------                        ----   -------   -------
+    .\
+       empty_sysconfig_main.obj      57     0         303    
+       f2837xd_codestartbranch.obj   10     0         0      
+    +--+-----------------------------+------+---------+---------+
+       Total:                        67     0         303    
+                                                             
+    .\app\source\
+       tformat.obj                   1465   378       0      
+    +--+-----------------------------+------+---------+---------+
+       Total:                        1465   378       0      
+                                                             
+    .\lib\source\
+       pm_tformat_source.obj         1264   123       0      
+       pm_tformat_crc.obj            244    0         0      
+    +--+-----------------------------+------+---------+---------+
+       Total:                        1508   123       0      
+                                                             
+    .\syscfg\
+       board.obj                     2535   373       0      
+       device.obj                    1139   78        0      
+       clb_config.obj                619    61        32     
+    +--+-----------------------------+------+---------+---------+
+       Total:                        4293   512       32     
+                                                             
+    C:\ti\C2000Ware_6_00_01_00\driverlib\f2837xd\driverlib\ccs\Debug\driverlib_eabi.lib
+       sysctl.obj                    1248   194       0      
+       gpio.obj                      310    188       0      
+       spi.obj                       216    187       0      
+       clb.obj                       176    187       0      
+       interrupt.obj                 214    0         0      
+       xbar.obj                      93     0         0      
+    +--+-----------------------------+------+---------+---------+
+       Total:                        2257   756       0      
+                                                             
+    C:\ti\ccs2020\ccs\tools\compiler\ti-cgt-c2000_22.6.2.LTS\lib\rts2800_fpu32_eabi.lib
+       fs_div28.asm.obj              136    0         0      
+       exit.c.obj                    41     0         6      
+       copy_decompress_lzss.c.obj    46     0         0      
+       autoinit.c.obj                43     0         0      
+       memcpy.c.obj                  29     0         0      
+       boot28.asm.obj                23     0         0      
+       _lock.c.obj                   9      0         4      
+       copy_zero_init.c.obj          13     0         0      
+       args_main.c.obj               12     0         0      
+       copy_decompress_none.c.obj    8      0         0      
+       pre_init.c.obj                2      0         0      
+       startup.c.obj                 1      0         0      
+    +--+-----------------------------+------+---------+---------+
+       Total:                        363    0         10     
+                                                             
+       Stack:                        0      0         1016   
+       Linker Generated:             0      57        0      
+    +--+-----------------------------+------+---------+---------+
+       Grand Total:                  9953   1826      1361   
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 000003e8 records: 5, size/record: 4, table size: 20
+	.data.3: load addr=000003c2, load size=00000009 bytes, run addr=0000d030, run size=00000020 bytes, compression=lzss
+	.data.1: load addr=000003cb, load size=00000008 bytes, run addr=0000aa38, run size=00000008 bytes, compression=lzss
+	.data.2: load addr=000003d4, load size=00000006 bytes, run addr=0000aff8, run size=00000002 bytes, compression=copy
+	.bss.1: load addr=000003e0, load size=00000004 bytes, run addr=0000aef8, run size=00000100 bytes, compression=zero_init
+	.bss.2: load addr=000003e4, load size=00000004 bytes, run addr=0000d000, run size=00000030 bytes, compression=zero_init
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 000003da records: 3, size/record: 2, table size: 6
+	index: 0, handler: __TI_zero_init
+	index: 1, handler: __TI_decompress_lzss
+	index: 2, handler: __TI_decompress_none
+
+
+GLOBAL DATA SYMBOLS: SORTED BY DATA PAGE
+
+address     data page           name
+--------    ----------------    ----
+00000400      10 (00000400)     __stack
+
+0000aa38     2a8 (0000aa00)     __TI_enable_exit_profile_output
+0000aa3a     2a8 (0000aa00)     __TI_cleanup_ptr
+0000aa3c     2a8 (0000aa00)     __TI_dtors_ptr
+0000aa3e     2a8 (0000aa00)     _lock
+
+0000aef8     2bb (0000aec0)     tformatCRCtable
+
+0000aff8     2bf (0000afc0)     _unlock
+
+0000d000     340 (0000d000)     tformatSpiRxIsrTicker
+0000d002     340 (0000d000)     tformatData
+0000d014     340 (0000d000)     errorData
+0000d018     340 (0000d000)     encoderData
+0000d01e     340 (0000d000)     commandData
+0000d024     340 (0000d000)     tformatRxData
+0000d030     340 (0000d000)     TileTformatHLCInstr
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+page  address   name                                     
+----  -------   ----                                     
+0     0000c9f3  Board_init                               
+0     00008bea  C$$EXIT                                  
+0     0000cac1  CLBXBAR_init                             
+0     00008761  CLB_configCounterLoadMatch               
+0     0000ca5d  CLB_init                                 
+0     0000b2f2  Device_bootCPU2                          
+0     0000b2c1  Device_configureTMXAnalogTrim            
+0     0000b16f  Device_enableAllPeripherals              
+0     0000b2ab  Device_enableUnbondedGPIOPullups         
+0     0000b27b  Device_enableUnbondedGPIOPullupsFor100Pin
+0     0000b298  Device_enableUnbondedGPIOPullupsFor176Pin
+0     0000b11e  Device_init                              
+0     0000b25a  Device_initGPIO                          
+0     0000cace  EPWM_init                                
+0     0000cb8d  GPIO_init                                
+0     00008961  GPIO_setControllerCore                   
+0     00008aa6  GPIO_setDirectionMode                    
+0     00008800  GPIO_setPadConfig                        
+0     00008998  GPIO_setPinConfig                        
+0     000089cf  GPIO_setQualificationMode                
+0     0000cba9  INPUTXBAR_init                           
+0     00008d29  Interrupt_defaultHandler                 
+0     00008a06  Interrupt_enable                         
+0     0000b7f6  Interrupt_illegalOperationHandler        
+0     000087ba  Interrupt_initModule                     
+0     00008c5a  Interrupt_initVectorTable                
+0     00008df1  Interrupt_nmiHandler                     
+0     0000cbb7  OUTPUTXBAR_TXEN_init                     
+0     0000cbb4  OUTPUTXBAR_init                          
+0     0000ca60  PM_TFORMAT_CLB_init                      
+0     00008a73  PM_tformat_generateCRCTable              
+0     00008251  PM_tformat_receiveData                   
+0     0000025f  PM_tformat_receiveDataID0_1_7_8_C        
+0     000002b7  PM_tformat_receiveDataID2                
+0     000002dd  PM_tformat_receiveDataID3                
+0     00000364  PM_tformat_receiveDataID6                
+0     0000032d  PM_tformat_receiveDataIDD                
+0     00008214  PM_tformat_setFreq                       
+0     0000824a  PM_tformat_setupCommand                  
+0     00000193  PM_tformat_setupCommandReadEEPROM        
+0     0000022e  PM_tformat_setupCommandReadoutOrReset    
+0     000001d9  PM_tformat_setupCommandWriteEEPROM       
+0     0000818b  PM_tformat_setupPeriph                   
+0     0000822d  PM_tformat_startOperation                
+0     0000039b  PM_tformat_updateEncoderID               
+0     000003a3  PM_tformat_updatePositionOrTurns         
+0     0000ca0a  PinMux_init                              
+0     00008a3d  SPI_clearInterruptStatus                 
+0     00008ad7  SPI_enableInterrupt                      
+0     0000cbca  SPI_init                                 
+0     00008705  SPI_setConfig                            
+0     0000cc0d  SYNC_init                                
+0     0000cc2b  SYSCTL_init                              
+0     000003be  SysCtl_delay                             
+0     00008852  SysCtl_getClock                          
+0     0000869d  SysCtl_getDeviceParametric               
+0     00008cca  SysCtl_getLowSpeedClock                  
+0     000088a3  SysCtl_selectOscSource                   
+0     000088eb  SysCtl_selectOscSourceAuxPLL             
+0     0000b6de  SysCtl_selectXTAL                        
+0     00008494  SysCtl_setClock                          
+0     0000cb90  TFORMAT_GPIO_PWRCTRL_init                
+1     0000d030  TileTformatHLCInstr                      
+0     00008b06  XBAR_setCLBMuxConfig                     
+0     00008b63  XBAR_setOutputMuxConfig                  
+0     000003e8  __TI_CINIT_Base                          
+0     000003fc  __TI_CINIT_Limit                         
+0     000003fc  __TI_CINIT_Warm                          
+0     000003da  __TI_Handler_Table_Base                  
+0     000003e0  __TI_Handler_Table_Limit                 
+1     000007f8  __TI_STACK_END                           
+abs   000003f8  __TI_STACK_SIZE                          
+0     00008bbf  __TI_auto_init_nobinit_nopinit           
+1     0000aa3a  __TI_cleanup_ptr                         
+0     00008b91  __TI_decompress_lzss                     
+0     00008e04  __TI_decompress_none                     
+1     0000aa3c  __TI_dtors_ptr                           
+1     0000aa38  __TI_enable_exit_profile_output          
+abs   ffffffff  __TI_pprof_out_hndl                      
+abs   ffffffff  __TI_prof_data_size                      
+abs   ffffffff  __TI_prof_data_start                     
+0     00008dcd  __TI_zero_init_nomemset                  
+0     0000b76e  __c28xabi_divf                           
+n/a   UNDEFED   __c_args__                               
+0     0000b46c  __error__                                
+1     00000400  __stack                                  
+0     00008dda  _args_main                               
+0     00008d12  _c_int00                                 
+1     0000aa3e  _lock                                    
+0     00008e03  _nop                                     
+0     00008dff  _register_lock                           
+0     00008dfb  _register_unlock                         
+0     00008e1d  _system_post_cinit                       
+0     00008e1b  _system_pre_init                         
+1     0000aff8  _unlock                                  
+0     00008bea  abort                                    
+0     00000000  code_start                               
+1     0000d01e  commandData                              
+1     0000d018  encoderData                              
+1     0000d014  errorData                                
+0     00008bec  exit                                     
+0     0000b611  initTileTformat                          
+0     0000894c  main                                     
+0     00008c78  memcpy                                   
+0     0000cac4  myCLBXBAR0_init                          
+0     0000cbac  myINPUTXBARINPUT0_init                   
+0     0000cbcd  mySPI0_init                              
+1     0000aef8  tformatCRCtable                          
+1     0000d002  tformatData                              
+1     0000d024  tformatRxData                            
+1     0000d000  tformatSpiRxIsrTicker                    
+0     0000c000  tformat_checkError                       
+0     00008442  tformat_configEPWM4                      
+0     0000c05b  tformat_exCommands                       
+0     0000c3ba  tformat_getCRC                           
+0     00000291  tformat_getCRCID0_1_7_8_C                
+0     0000c334  tformat_getCRCID2                        
+0     0000c34e  tformat_getCRCID3                        
+0     0000c3a2  tformat_getCRCID6                        
+0     0000c38a  tformat_getCRCIDD                        
+0     000083fd  tformat_init                             
+0     0000844e  tformat_initSPIFIFO                      
+0     000081cb  tformat_receiveDataError                 
+0     0000c3f5  tformat_spiRxISR                         
+0     0000c20c  tformat_testEEPROMCommands               
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+page  address   name                                     
+----  -------   ----                                     
+0     00000000  code_start                               
+0     00000193  PM_tformat_setupCommandReadEEPROM        
+0     000001d9  PM_tformat_setupCommandWriteEEPROM       
+0     0000022e  PM_tformat_setupCommandReadoutOrReset    
+0     0000025f  PM_tformat_receiveDataID0_1_7_8_C        
+0     00000291  tformat_getCRCID0_1_7_8_C                
+0     000002b7  PM_tformat_receiveDataID2                
+0     000002dd  PM_tformat_receiveDataID3                
+0     0000032d  PM_tformat_receiveDataIDD                
+0     00000364  PM_tformat_receiveDataID6                
+0     0000039b  PM_tformat_updateEncoderID               
+0     000003a3  PM_tformat_updatePositionOrTurns         
+0     000003be  SysCtl_delay                             
+0     000003da  __TI_Handler_Table_Base                  
+0     000003e0  __TI_Handler_Table_Limit                 
+0     000003e8  __TI_CINIT_Base                          
+0     000003fc  __TI_CINIT_Limit                         
+0     000003fc  __TI_CINIT_Warm                          
+0     0000818b  PM_tformat_setupPeriph                   
+0     000081cb  tformat_receiveDataError                 
+0     00008214  PM_tformat_setFreq                       
+0     0000822d  PM_tformat_startOperation                
+0     0000824a  PM_tformat_setupCommand                  
+0     00008251  PM_tformat_receiveData                   
+0     000083fd  tformat_init                             
+0     00008442  tformat_configEPWM4                      
+0     0000844e  tformat_initSPIFIFO                      
+0     00008494  SysCtl_setClock                          
+0     0000869d  SysCtl_getDeviceParametric               
+0     00008705  SPI_setConfig                            
+0     00008761  CLB_configCounterLoadMatch               
+0     000087ba  Interrupt_initModule                     
+0     00008800  GPIO_setPadConfig                        
+0     00008852  SysCtl_getClock                          
+0     000088a3  SysCtl_selectOscSource                   
+0     000088eb  SysCtl_selectOscSourceAuxPLL             
+0     0000894c  main                                     
+0     00008961  GPIO_setControllerCore                   
+0     00008998  GPIO_setPinConfig                        
+0     000089cf  GPIO_setQualificationMode                
+0     00008a06  Interrupt_enable                         
+0     00008a3d  SPI_clearInterruptStatus                 
+0     00008a73  PM_tformat_generateCRCTable              
+0     00008aa6  GPIO_setDirectionMode                    
+0     00008ad7  SPI_enableInterrupt                      
+0     00008b06  XBAR_setCLBMuxConfig                     
+0     00008b63  XBAR_setOutputMuxConfig                  
+0     00008b91  __TI_decompress_lzss                     
+0     00008bbf  __TI_auto_init_nobinit_nopinit           
+0     00008bea  C$$EXIT                                  
+0     00008bea  abort                                    
+0     00008bec  exit                                     
+0     00008c5a  Interrupt_initVectorTable                
+0     00008c78  memcpy                                   
+0     00008cca  SysCtl_getLowSpeedClock                  
+0     00008d12  _c_int00                                 
+0     00008d29  Interrupt_defaultHandler                 
+0     00008dcd  __TI_zero_init_nomemset                  
+0     00008dda  _args_main                               
+0     00008df1  Interrupt_nmiHandler                     
+0     00008dfb  _register_unlock                         
+0     00008dff  _register_lock                           
+0     00008e03  _nop                                     
+0     00008e04  __TI_decompress_none                     
+0     00008e1b  _system_pre_init                         
+0     00008e1d  _system_post_cinit                       
+0     0000b11e  Device_init                              
+0     0000b16f  Device_enableAllPeripherals              
+0     0000b25a  Device_initGPIO                          
+0     0000b27b  Device_enableUnbondedGPIOPullupsFor100Pin
+0     0000b298  Device_enableUnbondedGPIOPullupsFor176Pin
+0     0000b2ab  Device_enableUnbondedGPIOPullups         
+0     0000b2c1  Device_configureTMXAnalogTrim            
+0     0000b2f2  Device_bootCPU2                          
+0     0000b46c  __error__                                
+0     0000b611  initTileTformat                          
+0     0000b6de  SysCtl_selectXTAL                        
+0     0000b76e  __c28xabi_divf                           
+0     0000b7f6  Interrupt_illegalOperationHandler        
+0     0000c000  tformat_checkError                       
+0     0000c05b  tformat_exCommands                       
+0     0000c20c  tformat_testEEPROMCommands               
+0     0000c334  tformat_getCRCID2                        
+0     0000c34e  tformat_getCRCID3                        
+0     0000c38a  tformat_getCRCIDD                        
+0     0000c3a2  tformat_getCRCID6                        
+0     0000c3ba  tformat_getCRC                           
+0     0000c3f5  tformat_spiRxISR                         
+0     0000c9f3  Board_init                               
+0     0000ca0a  PinMux_init                              
+0     0000ca5d  CLB_init                                 
+0     0000ca60  PM_TFORMAT_CLB_init                      
+0     0000cac1  CLBXBAR_init                             
+0     0000cac4  myCLBXBAR0_init                          
+0     0000cace  EPWM_init                                
+0     0000cb8d  GPIO_init                                
+0     0000cb90  TFORMAT_GPIO_PWRCTRL_init                
+0     0000cba9  INPUTXBAR_init                           
+0     0000cbac  myINPUTXBARINPUT0_init                   
+0     0000cbb4  OUTPUTXBAR_init                          
+0     0000cbb7  OUTPUTXBAR_TXEN_init                     
+0     0000cbca  SPI_init                                 
+0     0000cbcd  mySPI0_init                              
+0     0000cc0d  SYNC_init                                
+0     0000cc2b  SYSCTL_init                              
+1     00000400  __stack                                  
+1     000007f8  __TI_STACK_END                           
+1     0000aa38  __TI_enable_exit_profile_output          
+1     0000aa3a  __TI_cleanup_ptr                         
+1     0000aa3c  __TI_dtors_ptr                           
+1     0000aa3e  _lock                                    
+1     0000aef8  tformatCRCtable                          
+1     0000aff8  _unlock                                  
+1     0000d000  tformatSpiRxIsrTicker                    
+1     0000d002  tformatData                              
+1     0000d014  errorData                                
+1     0000d018  encoderData                              
+1     0000d01e  commandData                              
+1     0000d024  tformatRxData                            
+1     0000d030  TileTformatHLCInstr                      
+abs   000003f8  __TI_STACK_SIZE                          
+abs   ffffffff  __TI_pprof_out_hndl                      
+abs   ffffffff  __TI_prof_data_size                      
+abs   ffffffff  __TI_prof_data_start                     
+n/a   UNDEFED   __c_args__                               
+
+[125 symbols]

@@ -1,0 +1,13 @@
+"./syscfg/board.obj"
+"./syscfg/device.obj"
+"./syscfg/clb_config.obj"
+"./syscfg/clb_sim.obj"
+"./syscfg/c2000ware_libraries.obj"
+"./f2837xd_codestartbranch.obj"
+"./empty_sysconfig_main.obj"
+"./app/source/tformat.obj"
+"./lib/source/pm_tformat_crc.obj"
+"./lib/source/pm_tformat_source.obj"
+"../2837xD_RAM_lnk_cpu1.cmd"
+"C:/ti/C2000Ware_6_00_01_00/driverlib/f2837xd/driverlib/ccs/Debug/driverlib.lib"
+-llibc.a
